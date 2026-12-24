@@ -23,15 +23,8 @@ to make https open:
 <img width="1210" height="636" alt="image" src="https://github.com/user-attachments/assets/dd6734fd-6fe8-492d-b107-08d6f1a33a6d" />
 
 ----
-3. Dbeaver's Db is localDb NOT lightsailDb:
-
-Then whats my lightsailDb ->> watch DontDel-PostLightSailsDebaverDbIsNotOfLightSail thread inside my Claude.ai
-
-----
-4. Fixtures are not static and media files, damnIt!
-<img width="721" height="475" alt="image" src="https://github.com/user-attachments/assets/dcd73144-0c01-49a9-aff8-7762dd88248a" />
-
-<img width="638" height="413" alt="image" src="https://github.com/user-attachments/assets/985632a0-0550-4f21-b26f-d81659c65d24" />
+3. Static (vanya icon, Action-button-emoji etc) n media( vanya registeredUser le upload garni unharu ko fotos etc)
+<img width="650" height="462" alt="image" src="https://github.com/user-attachments/assets/6abc40d1-1492-4d7f-92c3-4e1b84afd51f" />
 
 ---
 Ignore this below First-time-setup- scenarios
