@@ -26,6 +26,11 @@ to make https open:
 3. Static (vanya icon, Action-button-emoji etc) n media( vanya registeredUser le upload garni unharu ko fotos etc)
 <img width="650" height="462" alt="image" src="https://github.com/user-attachments/assets/6abc40d1-1492-4d7f-92c3-4e1b84afd51f" />
 
+s3 set up gardaa ko, so notNeededNowButDontDel:
+<img width="1035" height="591" alt="image" src="https://github.com/user-attachments/assets/e94ce0fb-29ea-45ec-94ec-eeb6dc82180f" />
+<img width="502" height="550" alt="image" src="https://github.com/user-attachments/assets/a68ca651-0def-470e-9b6e-4cf9af9edc94" />
+
+
 ---
 Ignore this below First-time-setup- scenarios
 
