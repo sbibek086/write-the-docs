@@ -3,6 +3,7 @@ layout: page
 title: Interactive In-Demand Bootcamp course in Django
 category: Programming
 tags: [Programming]
+
 ---
 
 This is mobile reponsive page. Do zoom gesture if you are on smartphone to zoom-view.
