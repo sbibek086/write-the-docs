@@ -18,7 +18,7 @@ tags: [lifestyle]
 
 [वहाँ वास्तविक मान्छे नै हुनु हुन्थ्यो, जो रोगन पोडकास्टमा सद्गुरुलाई कोट गर्दै](https://youtu.be/RWTwJQvn3pI?si=Y7bNFmaYIVHOiuBj&t=409) र मेरो आफ्नै अनुसन्धानात्मक बुझाइले पनि
 
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/befbd770-8aed-4a49-8485-d83cd2ed57b1" />
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/cafd3ac3-8c2b-4bef-8488-030f420d4311" />
 
 समयको लामो अन्तरालसँगै यस व्यक्तिको वास्तविक पहिचान के थियो भन्ने कुरा निश्चित रूपमा भन्न सकिँदैन, तर सम्भवतः उनी विराकोचा (Viracocha) र गिल्गामेश (Gilgamesh) जस्तै उन्नत ज्ञान र सभ्यताबाट आएका त्यही वंश वा समुदायका व्यक्ति हुनसक्छन् ।
 
