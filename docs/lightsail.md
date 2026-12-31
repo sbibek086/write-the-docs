@@ -23,13 +23,19 @@ to make https open:
 <img width="1210" height="636" alt="image" src="https://github.com/user-attachments/assets/dd6734fd-6fe8-492d-b107-08d6f1a33a6d" />
 
 ----
-3. Static (vanya icon, Action-button-emoji etc) n media( vanya registeredUser le upload garni unharu ko fotos etc)
+3. Static (vanya icon, Action-button-emoji etc) n media( vanya registeredUser le upload garni unharu ko fotos etc)  
 <img width="650" height="462" alt="image" src="https://github.com/user-attachments/assets/6abc40d1-1492-4d7f-92c3-4e1b84afd51f" />
 
 s3 set up gardaa ko, so notNeededNowButDontDel:
 <img width="1035" height="591" alt="image" src="https://github.com/user-attachments/assets/e94ce0fb-29ea-45ec-94ec-eeb6dc82180f" />
 <img width="502" height="550" alt="image" src="https://github.com/user-attachments/assets/a68ca651-0def-470e-9b6e-4cf9af9edc94" />
 
+---
+4. RajanSettingUpInsideMyEc2ForFirstTime:
+
+<img width="1141" height="486" alt="image" src="https://github.com/user-attachments/assets/2bf24ae4-d2ea-4524-ab1a-b9e75ca8cb86" />
+<img width="952" height="657" alt="image" src="https://github.com/user-attachments/assets/7d59f7f9-19e9-4136-844e-5c3d5fda1442" />
+<img width="777" height="857" alt="image" src="https://github.com/user-attachments/assets/9ecd3e5f-b66f-466a-a604-188c7e322d9b" />
 
 ---
 Ignore this below First-time-setup- scenarios
@@ -37,8 +43,7 @@ Ignore this below First-time-setup- scenarios
 Creating lightsail instance for first time
 <img width="700" height="720" alt="image" src="https://github.com/user-attachments/assets/2ee42469-ef87-4f0c-9844-58a1c0019d4b" />
 
-yo mathi ko gardaa: <img width="994" height="691" alt="image" src="https://github.com/user-attachments/assets/3bb32802-4a83-4bff-b168-0f2898097e01" />
-<img width="888" height="289" alt="image" src="https://github.com/user-attachments/assets/3382165f-cb8c-4c2e-8268-0d779bf17790" />
+<img width="671" height="231" alt="image" src="https://github.com/user-attachments/assets/03109aa2-de71-4784-b569-7fa5abb0ef9b" />
 
 ---
 tyo pem file le ssh connect gardaa aako problem:
